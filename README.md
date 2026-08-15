@@ -1,3 +1,5 @@
+
+
 # Requiem
 
 A lightweight HTTP client for API testing. Uses 50-100MB RAM vs Postman's 300-500MB.
@@ -20,13 +22,13 @@ A lightweight HTTP client for API testing. Uses 50-100MB RAM vs Postman's 300-50
 ![alt text](doc/image.png)
 - Macosx x86_64
 ![alt text](doc/img2.jpg)
-- Macosx arch64
+- Macosx aarch64
 **To be added**
 - Windows11 x86_64
 ![alt text](doc/img3.jpg)
 
 
-## What's Working (v0.1.0)
+## What's Working (v0.0.1)
 
 - Request editor (GET, POST, headers, params, body)
 - JSON, form data, raw text
